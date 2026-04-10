@@ -405,16 +405,16 @@
     -->
     
     <form 
-      action="https://formspree.io/f/YOUR_FORM_ID" 
+      action="https://api.web3forms.com/submit" 
       method="POST"
       aria-labelledby="form-title"
     >
-      <!-- Hidden field for Formspree to identify the form -->
-      <input type="hidden" name="_subject" value="New Chef Collective Application">
-      <input type="hidden" name="_next" value="https://join.maverickoverlandco.com/thankyou">
+      <input type="hidden" name="access_key" value="1410129e-2174-4f2a-bf6d-4ac8453b07b7">
+      <input type="hidden" name="subject" value="New Chef Collective Application">
+      <input type="hidden" name="redirect" value="https://join.maverickoverlandco.com/thankyou">
       
       <!-- Honeypot spam protection -->
-      <input type="text" name="_gotcha" style="display:none">
+      <input type="checkbox" name="botcheck" style="display:none;">
       
       <!-- Header -->
       <div class="form-header">
